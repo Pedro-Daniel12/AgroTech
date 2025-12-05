@@ -5,10 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AgroTech - Sistema Inteligente para Pecuária</title>
   <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/whatsapp.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-  <!-- Header com navegação -->
+
   <header class="header">
     <nav class="navbar">
       <div class="nav-container">
@@ -31,7 +32,7 @@
     </nav>
   </header>
 
-  <!-- Seção Hero -->
+  <!-- Hero -->
   <section class="hero" id="inicio">
     <div class="hero-overlay"></div>
     <div class="hero-content">
@@ -48,7 +49,7 @@
     </div>
   </section>
 
-  <!-- Seção Sobre -->
+  <!-- Sobre -->
   <section class="section about" id="sobre">
     <div class="container">
       <div class="section-header">
@@ -65,7 +66,7 @@
           <div class="stat-icon">
             <i class="fas fa-chart-line"></i>
           </div>
-          <h3 class="stat-number" data-count="30">0</h3>
+         
           <p class="stat-text">Aumento de produtividade</p>
         </div>
         
@@ -73,7 +74,7 @@
           <div class="stat-icon">
             <i class="fas fa-clock"></i>
           </div>
-          <h3 class="stat-number" data-count="40">0</h3>
+          
           <p class="stat-text">Redução de tempo de manejo</p>
         </div>
         
@@ -81,14 +82,14 @@
           <div class="stat-icon">
             <i class="fas fa-leaf"></i>
           </div>
-          <h3 class="stat-number" data-count="25">0</h3>
+
           <p class="stat-text">Economia de recursos</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Seção Recursos -->
+
   <section class="section features" id="recursos">
     <div class="container">
       <div class="section-header">
@@ -155,7 +156,7 @@
     </div>
   </section>
 
-  <!-- Seção Contato -->
+  <!-- Contato -->
   <section class="section contact" id="contato">
     <div class="container">
       <div class="section-header">
@@ -174,7 +175,7 @@
             </div>
             <div class="contact-details">
               <h3>Localização</h3>
-              <p>Rua da Inovação, 123<br>Cidade Tecnológica, BR</p>
+              <p>Rua da São jose, 53<br>Diamante - PB</p>
             </div>
           </div>
           
@@ -184,7 +185,7 @@
             </div>
             <div class="contact-details">
               <h3>Telefone</h3>
-              <p>(11) 99999-9999</p>
+              <p>(83) 98649-4575</p>
             </div>
           </div>
           
@@ -194,26 +195,34 @@
             </div>
             <div class="contact-details">
               <h3>E-mail</h3>
-              <p>contato@agrotech.com.br</p>
+              <p>agrotech775@gmail.com</p>
             </div>
           </div>
         </div>
-        
-        <form class="contact-form animate-on-scroll">
-          <div class="form-group">
-            <input type="text" placeholder="Seu nome" required>
+
+         <div class="contact-item">
+            <div class="contact-icon">
+              <i class="fab fa-whatsapp"></i>
+            </div>
+            <div class="contact-details">
+              <h3>WhatsApp</h3>
+              <p>Fale diretamente conosco</p>
+              <a href="https://wa.me/5583986494575" class="btn-whatsapp-contact" target="_blank">
+                <i class="fab fa-whatsapp"></i> Enviar Mensagem
+              </a>
+            </div>
           </div>
-          <div class="form-group">
-            <input type="email" placeholder="Seu e-mail" required>
-          </div>
-          <div class="form-group">
-            <textarea placeholder="Sua mensagem" rows="5" required></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
-        </form>
-      </div>
+        </div>
+
     </div>
   </section>
+  <!-- botao flutuante whasapp -->
+   <div class="whatsapp-float">
+    <a href="https://wa.me/5583986494575" target="_blank" title="Fale conosco no WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+    <span class="whatsapp-tooltip">Fale conosco!</span>
+  </div>
 
   <!-- Footer -->
   <footer class="footer">
@@ -225,13 +234,6 @@
         </div>
         <p class="footer-description">Tecnologia avançada para a pecuária moderna e sustentável.</p>
         
-        <div class="footer-social">
-          <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
-          <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
-          <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
-          <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
-        </div>
-      </div>
       
       <div class="footer-bottom">
         <p>&copy; 2025 AgroTech — Projeto desenvolvido para a Feira Tecnológica</p>

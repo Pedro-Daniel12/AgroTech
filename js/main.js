@@ -1,6 +1,8 @@
 // script.js
 
 document.addEventListener('DOMContentLoaded', function() {
+
+  
   
   // Menu mobile toggle
   const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
@@ -18,7 +20,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
   });
   
-  // Fechar menu ao clicar em um link
+ 
   document.querySelectorAll('.nav-link').forEach(link => {
     link.addEventListener('click', function() {
       navMenu.classList.remove('active');
@@ -27,7 +29,7 @@ document.addEventListener('DOMContentLoaded', function() {
     });
   });
   
-  // Header scroll effect
+
   const header = document.querySelector('.header');
   
   window.addEventListener('scroll', function() {
@@ -38,7 +40,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
   });
   
-  // Animações ao scroll
+ 
   const animateElements = document.querySelectorAll('.animate-on-scroll');
   
   function checkScroll() {
@@ -54,14 +56,14 @@ document.addEventListener('DOMContentLoaded', function() {
     });
   }
   
-  // Contador animado para estatísticas
+ 
   function animateCounters() {
     const counters = document.querySelectorAll('.stat-number');
     
     counters.forEach(counter => {
       const target = +counter.getAttribute('data-count');
-      const speed = 2000; // duração da animação em ms
-      const increment = target / (speed / 16); // 60fps
+      const speed = 2000; 
+      const increment = target / (speed / 16); 
       let current = 0;
       
       const updateCounter = () => {
@@ -74,7 +76,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }
       };
       
-      // Iniciar quando o elemento estiver visível
+    
       const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
           if (entry.isIntersecting) {
@@ -88,14 +90,13 @@ document.addEventListener('DOMContentLoaded', function() {
     });
   }
   
-  // Form submission
+ 
   const contactForm = document.querySelector('.contact-form');
   
   if (contactForm) {
     contactForm.addEventListener('submit', function(e) {
       e.preventDefault();
-      
-      // Simulação de envio
+   
       const submitBtn = this.querySelector('button[type="submit"]');
       const originalText = submitBtn.textContent;
       
@@ -111,7 +112,7 @@ document.addEventListener('DOMContentLoaded', function() {
     });
   }
   
-  // Scroll suave para links internos
+ 
   document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function(e) {
       e.preventDefault();
@@ -132,13 +133,13 @@ document.addEventListener('DOMContentLoaded', function() {
     });
   });
   
-  // Inicializações
+
   checkScroll();
   animateCounters();
   
   window.addEventListener('scroll', checkScroll);
   
-  // Hero scroll indicator
+
   const scrollIndicator = document.querySelector('.hero-scroll-indicator');
   if (scrollIndicator) {
     scrollIndicator.addEventListener('click', function() {
@@ -152,7 +153,7 @@ document.addEventListener('DOMContentLoaded', function() {
     });
   }
   
-  // Efeito de digitação no título (opcional)
+
   const heroTitle = document.querySelector('.hero-title');
   if (heroTitle) {
     const originalText = heroTitle.textContent;
@@ -167,7 +168,6 @@ document.addEventListener('DOMContentLoaded', function() {
       }
     }
     
-    // Iniciar efeito de digitação quando a página carregar
     setTimeout(typeWriter, 500);
   }
 });
